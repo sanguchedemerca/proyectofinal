@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Flex Demo</title>
+</head>
+<body class="cuerpotp6">
+    <header class="header">
+        <h1 id="titulo">Dolce Giorno Panadería</h1>
+        <h2 id="subtitulo">Flex Demo</h2>
+
+
+
+        <nav>
+            <ul>
+                <li><a class="nav-link" href="home.html">Home</a></li>
+                <li><a class="nav-link" href="productos.html">Productos</a></li>
+                <li><a class="nav-link" href="recetas.html">Recetas</a></li>
+                <li><a class="nav-link" href="trabaja.html">Trabaja con nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h2>Ejemplo interactivo de <code>FLEX-DIRECTION</code></h2>
+
+    <div class="botonestp6">
+        <button onclick="cambiarDireccion('row')">row</button>
+        <button onclick="cambiarDireccion('row-reverse')">row-reverse</button>
+        <button onclick="cambiarDireccion('column')">column</button>
+        <button onclick="cambiarDireccion('column-reverse')">column-reverse</button>
+    </div>
+
+    <div class="contenedoretp6" id="contenedoretp6">
+        <div class="itemtp6">Elemento 1</div>
+        <div class="itemtp6">Elemento 2</div>
+        <div class="itemtp6">Elemento 3</div>
+    </div>
+
+    <script>
+        function cambiarDireccion(direccion) {
+            const contenedor = document.getElementById('contenedoretp6');
+            contenedor.style.flexDirection = direccion;
+        }
+    </script>
+</body>
+</html>

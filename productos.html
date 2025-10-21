@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Productos</title>
+</head>
+<body>
+    <header class="header">
+        <h1 id="titulo">Dolce Giorno Panadería</h1>
+        <h2 id="subtitulo">Productos</h2>
+
+
+
+        <nav>
+            <ul>
+                <li><a class="nav-link" href="home.html">Home</a></li>
+                <li><a class="nav-link" href="productos.html">Productos</a></li>
+                <li><a class="nav-link" href="recetas.html">Recetas</a></li>
+                <li><a class="nav-link" href="trabaja.html">Trabaja con nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 id="ej3-titulo">Nuestros productos</h1>
+    <h3 id="ej3-subtitulo">Sabores que despiertan tus sentidos</h3>
+
+    <button class="inline-block" onclick="filterProducts('panificados')">Panificados</button>
+    <button class="inline-block" onclick="filterProducts('pasteleria')">Pastelería</button>
+    <button class="inline-block" onclick="filterProducts('facturas')">Facturas</button>
+    <button class="inline-block" onclick="filterProducts('almacen')">Almacén</button>
+    <button class="inline-block" onclick="filterProducts('galletas')">Galletas</button>
+    <button class="inline-block" onclick="filterProducts('reposteria')">Repostería</button>
+
+    <div class="fotos">
+       <img src="index.image/tortachocolate.jpg" alt="torta de chocolate" data-category="pasteleria reposteria">
+       <img src="index.image/cookies.jpg" alt="cookies" data-category="galletas pasteleria">
+       <img src="index.image/cupcakes.jpg" alt="cupcakes" data-category="pasteleria reposteria">
+       <img src="index.image/croissant.jpg" alt="croissant" data-category="facturas">
+       <img src="index.image/medialunas.jpg" alt="medialunas" data-category="facturas">
+       <img src="index.image/baguettes.jpg" alt="baguettes" data-category="panificados">
+       <img src="index.image/mermelada.jpg" alt="mermelada" data-category="almacen">
+       <img src="index.image/miel.jpg" alt="miel" data-category="almacen">
+       <img src="index.image/chocotorta.jpg" alt="chocotorta" data-category="pasteleria reposteria">
+       <img id="cremona" src="index.image/cremona.jpg" alt="cremona" data-category="panificados">
+    </div>
+
+    <nav id="ej3-navegador">
+        <a class="block" href="home.html">Home</a>
+        <a class="block" href="recetas.html">Recetas</a>
+        <a class="block" href="otros-productos.html">Otros productos</a>
+        <a class="block" href="quienes-somos.html">Seguinos en redes</a>
+        <a class="block" href="trabaja.html">Trabajá con nosotros</a>
+    </nav>
+
+    <p id="none">En esta sección mostramos todos los productos que ofrecemos, está hecha para que puedan ver lo trabajado en el ejercicio 3.</p>
+
+    <script>
+        function filterProducts(category) {
+            const images = document.querySelectorAll('.fotos img');
+            images.forEach(img => {
+                const categories = img.dataset.category.split(' ');
+                if (categories.includes(category)) {
+                    img.style.display = 'inline-block';
+                } else {
+                    img.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

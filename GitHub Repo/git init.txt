@@ -1,0 +1,5 @@
+git init
+git config user.name "sanguchedemerca"
+git config user.email "debora.chambi.240@alu.tecnica29de6.edu.ar"
+git add .
+git commit -m "Primer commit - sitio inicial"
